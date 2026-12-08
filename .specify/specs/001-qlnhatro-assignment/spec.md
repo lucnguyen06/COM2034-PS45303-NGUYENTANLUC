@@ -58,7 +58,7 @@
 - Connect as `Admin_LucNTPS45303` and perform a verified database backup (`BACKUP DATABASE` + `RESTORE VERIFYONLY`).
 
 ### N1–N3 Deliverables
-- **N1**: `Assignment/01_ThietKe_DuLieu.sql` .. `05_SaoLuu.sql`, `Assignment/ERD_QLNHATRO.drawio`, and exported `.mdf` / `.ldf` / `.bak` under `Assignment/N1_CSDL/`.
+- **N1**: `Assignment/01_ThietKe_DuLieu.sql`, `Y3_1_ThemThongTin.sql`, `Y3_2a_TimKiemNhaTro.sql`, `Y3_2b_HamMaNguoiDung.sql`, `Y3_2c_HamDemLikeDislike.sql`, `Y3_2d_ViewTop10NhaTro.sql`, `Y3_2e_XemDanhGiaNhaTro.sql`, `Y3_3_1_XoaNhaTroTheoDislike.sql`, `Y3_3_2_XoaNhaTroTheoNgay.sql`, `Y4_1_TaoNguoiDung_PhanQuyen.sql`, `Y4_2_SaoLuuCSDL.sql`, `Assignment/ERD_QLNHATRO.drawio`, and exported `.mdf` / `.ldf` / `.bak` under `Assignment/N1_CSDL/`.
 - **N2**: Native `.docx` report `Assignment/N2_BaoCao_COM2034_LucNTPS45303.docx`.
 - **N3**: Video recording checklist & walkthrough `Assignment/N3_HuongDanQuayVideo_Y4.md`.
 

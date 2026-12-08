@@ -32,8 +32,8 @@ Mở phần mềm quay màn hình (OBS Studio, Camtasia hoặc Xbox Game Bar), b
 - Mở **SQL Server Management Studio (SSMS)**, kết nối tới `.\SQLEXPRESS` bằng **Windows Authentication**.
 - Mở rộng **Databases** → chỉ vào `QLNHATRO_LucNTPS45303` (cho thấy đã có sẵn 4 bảng, View, Stored Procedures, Functions).
 
-### Bước 2: Chạy lại / trình bày script tạo và phân quyền người dùng (`04_PhanQuyen.sql`)
-- Mở tệp `Assignment\04_PhanQuyen.sql` trong SSMS và nhấn **F5 (Execute)** để chứng minh tạo 2 tài khoản:
+### Bước 2: Chạy lại / trình bày script tạo và phân quyền người dùng (`Y4_1_TaoNguoiDung_PhanQuyen.sql`)
+- Mở tệp `Assignment\Y4_1_TaoNguoiDung_PhanQuyen.sql` trong SSMS và nhấn **F5 (Execute)** để chứng minh tạo 2 tài khoản:
   - `Admin_LucNTPS45303` (mật khẩu: `Admin@LucNT45303!`)
   - `User_LucNTPS45303` (mật khẩu: `User@LucNT45303!`)
 - Trong **Object Explorer**, mở rộng:
@@ -51,7 +51,7 @@ Mở phần mềm quay màn hình (OBS Studio, Camtasia hoặc Xbox Game Bar), b
 - Chứng minh phạm vi quyền:
   - Mở `Databases → QLNHATRO_LucNTPS45303 → Tables` → `SELECT TOP 10 * FROM dbo.NHATRO;` chạy thành công.
   - Thử truy cập CSDL khác (nếu có, ví dụ `QLNHATRO` hoặc `msdb`) để thấy tài khoản không thể mở CSDL khác.
-- Mở file `Assignment\05_SaoLuu.sql` trong tab truy vấn **đang kết nối bằng `Admin_LucNTPS45303`** và nhấn **F5 (Execute)** (hoặc chuột phải vào `QLNHATRO_LucNTPS45303` → **Tasks → Back Up...**).
+- Mở file `Assignment\Y4_2_SaoLuuCSDL.sql` trong tab truy vấn **đang kết nối bằng `Admin_LucNTPS45303`** và nhấn **F5 (Execute)** (hoặc chuột phải vào `QLNHATRO_LucNTPS45303` → **Tasks → Back Up...**).
 - Cho thấy thông báo sao lưu thành công và file `QLNHATRO_LucNTPS45303_Backup.bak` đã được tạo trong thư mục `Backup` của SQL Server.
 
 ### Bước 4: Kết nối bằng tài khoản Thứ hai (`User_LucNTPS45303`) & Kiểm chứng quyền
@@ -77,10 +77,16 @@ Mở phần mềm quay màn hình (OBS Studio, Camtasia hoặc Xbox Game Bar), b
 1. Tạo một thư mục tạm (ví dụ `COM2034_LucNTPS45303_Assignment`) và sao chép các sản phẩm sau vào đúng cấu trúc:
    - **N1 (CSDL & Scripts):**
      - `01_ThietKe_DuLieu.sql`
-     - `02_ChucNang.sql`
-     - `03_KiemThu.sql`
-     - `04_PhanQuyen.sql`
-     - `05_SaoLuu.sql`
+     - `Y3_1_ThemThongTin.sql`
+     - `Y3_2a_TimKiemNhaTro.sql`
+     - `Y3_2b_HamMaNguoiDung.sql`
+     - `Y3_2c_HamDemLikeDislike.sql`
+     - `Y3_2d_ViewTop10NhaTro.sql`
+     - `Y3_2e_XemDanhGiaNhaTro.sql`
+     - `Y3_3_1_XoaNhaTroTheoDislike.sql`
+     - `Y3_3_2_XoaNhaTroTheoNgay.sql`
+     - `Y4_1_TaoNguoiDung_PhanQuyen.sql`
+     - `Y4_2_SaoLuuCSDL.sql`
      - `ERD_QLNHATRO.drawio`
      - Thư mục `N1_CSDL\` chứa `QLNHATRO_LucNTPS45303.mdf`, `QLNHATRO_LucNTPS45303_log.ldf` (và `QLNHATRO_LucNTPS45303_Backup.bak`)
    - **N2 (Báo cáo Word gốc):**
