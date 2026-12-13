@@ -1,4 +1,4 @@
-/*
+﻿/*
 ================================================================================
   MÔN HỌC  : COM2034 — Quản trị Cơ sở dữ liệu với SQL Server
   SINH VIÊN: Nguyễn Tấn Lực · MSSV: PS45303 · Login: LucNTPS45303
@@ -203,7 +203,7 @@ BEGIN TRY
             LaAnhBia    bit           NOT NULL CONSTRAINT DF_HINHANH_LaAnhBia DEFAULT (0),
             ThuTu       tinyint       NOT NULL CONSTRAINT DF_HINHANH_ThuTu DEFAULT (1),
             MoTaAnh     nvarchar(150) NULL,
-            CONSTRAINT UQ_HINHANH_ThuTu CHECK (ThuTu >= 1),
+            CONSTRAINT CK_HINHANH_ThuTu CHECK (ThuTu >= 1),
             CONSTRAINT UQ_HINHANH_MaNhaTro_ThuTu UNIQUE (MaNhaTro, ThuTu),
             CONSTRAINT CK_HINHANH_DuongDan CHECK (
                 LEN(LTRIM(RTRIM(DuongDanAnh))) > 0
@@ -330,28 +330,28 @@ BEGIN TRY
         --      tin #1 có 4 LIKE + 1 DISLIKE + 1 NULL; tin #3 có 3 DISLIKE; tin #5 có 2 DISLIKE; tin #11, #12 có 0 đánh giá)
         INSERT INTO dbo.DANHGIA (MaNhaTro, MaND, TrangThai, NoiDung, NgayDanhGia)
         VALUES
-            (1,  2,  'LIKE',    N'Giá hợp lý, phòng sạch sẽ.',          '2026-10-02 09:15:00'),
-            (1,  3,  'LIKE',    N'Chỗ để xe rộng rãi, an ninh tốt.',    '2026-10-02 14:20:00'),
-            (1,  4,  'LIKE',    NULL,                                   '2026-10-03 08:30:00'),
-            (1,  6,  'LIKE',    N'Chủ nhà thân thiện, gần trường.',     '2026-10-04 19:05:00'),
-            (1,  5,  'DISLIKE', N'Ngõ vào giờ cao điểm hơi hẹp.',       '2026-10-05 18:10:00'),
-            (2,  1,  'LIKE',    N'Đi bộ ra ga tàu điện rất thuận tiện.', '2026-10-04 10:00:00'),
-            (2,  3,  'LIKE',    N'Phòng thoáng, nội thất đầy đủ.',      '2026-10-05 16:40:00'),
-            (2,  10, 'LIKE',    N'Khu dân cư văn minh, yên tĩnh.',      '2026-10-06 11:25:00'),
-            (3,  2,  'DISLIKE', N'Buổi tối hơi ồn vì gần mặt ngõ.',     '2026-10-06 20:15:00'),
-            (3,  4,  'DISLIKE', N'Cầu thang lên tầng khá hẹp.',         '2026-10-07 09:45:00'),
-            (3,  7,  'DISLIKE', N'Phí gửi xe hơi cao.',                 '2026-10-08 15:30:00'),
-            (3,  5,  'LIKE',    N'Cửa sổ đón nắng buổi sáng đẹp.',      '2026-10-09 08:15:00'),
-            (4,  5,  'LIKE',    N'Khu phố yên tĩnh, nhà rộng.',         '2026-10-08 17:00:00'),
-            (4,  11, 'LIKE',    N'Phù hợp ở ghép tiết kiệm chi phí.',   '2026-10-09 19:20:00'),
-            (5,  6,  'DISLIKE', N'Phòng hơi nhỏ so với giá.',           '2026-10-10 13:10:00'),
-            (5,  8,  'DISLIKE', N'Thiếu chỗ phơi đồ.',                  '2026-10-11 16:50:00'),
-            (6,  7,  'LIKE',    N'Ban công thoáng mát, thang máy êm.',  '2026-10-12 10:35:00'),
-            (6,  12, 'LIKE',    N'Bảo vệ trực 24/7 rất an tâm.',        '2026-10-13 14:45:00'),
-            (7,  8,  'LIKE',    N'Khu bếp riêng sạch sẽ, dễ nấu ăn.',   '2026-10-14 09:20:00'),
-            (8,  9,  'LIKE',    N'Sân rộng để được nhiều xe.',          '2026-10-16 11:15:00'),
+            (1,  2,  'LIKE',    N'Giá hợp lý, phòng sạch sẽ.',            '2026-10-02 09:15:00'),
+            (1,  3,  'LIKE',    N'Chỗ để xe rộng rãi, an ninh tốt.',      '2026-10-02 14:20:00'),
+            (1,  4,  'LIKE',    NULL,                                     '2026-10-03 08:30:00'),
+            (1,  6,  'LIKE',    N'Chủ nhà thân thiện, gần trường.',       '2026-10-04 19:05:00'),
+            (1,  5,  'DISLIKE', N'Ngõ vào giờ cao điểm hơi hẹp.',         '2026-10-05 18:10:00'),
+            (2,  1,  'LIKE',    N'Đi bộ ra ga tàu điện rất thuận tiện.',   '2026-10-04 10:00:00'),
+            (2,  3,  'LIKE',    N'Phòng thoáng, nội thất đầy đủ.',        '2026-10-05 16:40:00'),
+            (2,  10, 'LIKE',    N'Khu dân cư văn minh, yên tĩnh.',        '2026-10-06 11:25:00'),
+            (3,  2,  'DISLIKE', N'Buổi tối hơi ồn vì gần mặt ngõ.',       '2026-10-06 20:15:00'),
+            (3,  4,  'DISLIKE', N'Cầu thang lên tầng khá hẹp.',           '2026-10-07 09:45:00'),
+            (3,  7,  'DISLIKE', N'Phí gửi xe hơi cao.',                   '2026-10-08 15:30:00'),
+            (3,  5,  'LIKE',    N'Cửa sổ đón nắng buổi sáng đẹp.',        '2026-10-09 08:15:00'),
+            (4,  5,  'LIKE',    N'Khu phố yên tĩnh, nhà rộng.',           '2026-10-08 17:00:00'),
+            (4,  11, 'LIKE',    N'Phù hợp ở ghép tiết kiệm chi phí.',     '2026-10-09 19:20:00'),
+            (5,  6,  'DISLIKE', N'Phòng hơi nhỏ so với giá.',             '2026-10-10 13:10:00'),
+            (5,  8,  'DISLIKE', N'Thiếu chỗ phơi đồ.',                    '2026-10-11 16:50:00'),
+            (6,  7,  'LIKE',    N'Ban công thoáng mát, thang máy êm.',    '2026-10-12 10:35:00'),
+            (6,  12, 'LIKE',    N'Bảo vệ trực 24/7 rất an tâm.',          '2026-10-13 14:45:00'),
+            (7,  8,  'LIKE',    N'Khu bếp riêng sạch sẽ, dễ nấu ăn.',     '2026-10-14 09:20:00'),
+            (8,  9,  'LIKE',    N'Sân rộng để được nhiều xe.',            '2026-10-16 11:15:00'),
             (9,  10, 'DISLIKE', N'Đường Phạm Hùng giờ tan tầm hay ùn tắc.', '2026-10-18 18:30:00'),
-            (10, 1,  'LIKE',    N'Khóa vân tay an toàn, gần bến buýt.', '2026-10-21 08:55:00');
+            (10, 1,  'LIKE',    N'Khóa vân tay an toàn, gần bến buýt.',   '2026-10-21 08:55:00');
 
         -- 4.5. TIENICH (12 bản ghi >= tối thiểu 10)
         SET IDENTITY_INSERT dbo.TIENICH ON;
