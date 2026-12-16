@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     Kiểm tra và đóng gói tự động sản phẩm Assignment COM2034 (N1, N2, N3) để nộp lên LMS.
 .DESCRIPTION

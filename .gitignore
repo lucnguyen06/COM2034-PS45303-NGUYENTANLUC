@@ -1,0 +1,16 @@
+# Visual Studio / SSMS local cache & locks
+.vs/
+*.vsidx
+*.suo
+*.user
+slnx.sqlite
+
+# Microsoft Office temp lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,4 +1,4 @@
-﻿/*
+/*
 ================================================================================
   MÔN HỌC  : COM2034 — Quản trị Cơ sở dữ liệu với SQL Server
   SINH VIÊN: Nguyễn Tấn Lực · MSSV: PS45303 · Login: LucNTPS45303
