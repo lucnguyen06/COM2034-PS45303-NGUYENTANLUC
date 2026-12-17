@@ -30,7 +30,7 @@ Mở phần mềm quay màn hình (OBS Studio, Camtasia hoặc Xbox Game Bar), b
 ### Bước 1: Mở kiểm tra tên máy & mở SSMS
 - Mở CMD/PowerShell gõ `hostname` (hiển thị `LucNTPS45303`) để giảng viên thấy rõ tên máy tính.
 - Mở **SQL Server Management Studio (SSMS)**, kết nối tới `.\SQLEXPRESS` bằng **Windows Authentication**.
-- Mở rộng **Databases** → chỉ vào `QLNHATRO_LucNTPS45303` (cho thấy đã có sẵn 4 bảng, View, Stored Procedures, Functions).
+- Mở rộng **Databases** → chỉ vào `o` (cho thấy đã có sẵn 4 bảng, View, Stored Procedures, Functions).
 
 ### Bước 2: Chạy lại / trình bày script tạo và phân quyền người dùng (`Y4_1_TaoNguoiDung_PhanQuyen.sql`)
 - Mở tệp `Assignment\Y4_1_TaoNguoiDung_PhanQuyen.sql` trong SSMS và nhấn **F5 (Execute)** để chứng minh tạo 2 tài khoản:
